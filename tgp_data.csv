@@ -2381,3 +2381,17 @@ date,state,location,fuel_type,price_cpl
 2026-12-11,WA,Perth,p95,196.4
 2026-12-11,WA,Perth,p98,206.5
 2026-12-11,WA,Perth,ulp91,185.4
+2026-12-15,QLD,Brisbane,diesel,217.0
+2026-12-15,QLD,Brisbane,e10,185.3
+2026-12-15,QLD,Brisbane,p95,198.2
+2026-12-15,QLD,Brisbane,p98,216.6
+2026-12-15,QLD,Brisbane,ulp91,185.3
+2026-12-15,VIC,Melbourne,diesel,211.5
+2026-12-15,VIC,Melbourne,e10,184.7
+2026-12-15,VIC,Melbourne,p95,192.5
+2026-12-15,VIC,Melbourne,p98,211.9
+2026-12-15,VIC,Melbourne,ulp91,183.0
+2026-12-15,WA,Perth,diesel,210.7
+2026-12-15,WA,Perth,p95,196.2
+2026-12-15,WA,Perth,p98,206.2
+2026-12-15,WA,Perth,ulp91,185.1
